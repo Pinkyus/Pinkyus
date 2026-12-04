@@ -1,4 +1,4 @@
-# Hola, soy Davis 👋
+# Hola, soy Davis 
 
 Estudiante de Ingeniería Civil en Computación en la UTEM, Chile. Me gusta construir herramientas que resuelven
 problemas reales: un punto de venta para un negocio, una asistente de voz para mi escritorio,
