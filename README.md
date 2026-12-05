@@ -25,3 +25,4 @@ un bot para manejar mi PC desde el celular. Trabajo con IA como compañera de de
 ## Contacto
 
 📧 jossepopazo@gmail.com
+www.linkedin.com/in/davis-lillo-opazo-b03a222a4
